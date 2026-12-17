@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #EF4444;
+  --color-brand-deep: #DC2626;
+  --color-brand-orange: #FF8A50;
+  --color-brand-green: #319B70;
+  --color-surface-white: #FFFFFF;
+  --color-surface-ivory: #FFF9F5;
+  --color-surface-grey: #F3F4F6;
+  --color-ink-navy: #18212F;
+  --color-ink-muted: #697386;
+  --color-border-hairline: #E5E7EB;
+
+  --font-display: "Outfit", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FFFFFF;
+    color: #18212F;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #18212F;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+    color: #18212F;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF9F5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF;
+}
+
+/* Agency Editorial Light-Theme Surfaces */
+.editorial-card {
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  box-shadow: 0 8px 24px -16px rgba(24, 33, 47, 0.08);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease;
+}
+
+.editorial-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 38px -18px rgba(24, 33, 47, 0.14);
+  border-color: #D1D5DB;
+}
+
+.brand-cta-bg,
+.brand-gradient-bg,
+.gradient-brand-bg {
+  background-color: #EF4444;
+  background-image: linear-gradient(135deg, #EF4444 0%, #DC2626 100%);
+}
+
+.brand-cta-bg:hover,
+.brand-gradient-bg:hover,
+.gradient-brand-bg:hover {
+  background-color: #DC2626;
+  background-image: linear-gradient(135deg, #DC2626 0%, #B91C1C 100%);
+}
+
+.img-editorial-zoom img {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.img-editorial-zoom:hover img {
+  transform: scale(1.04);
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

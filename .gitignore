@@ -1,0 +1,21 @@
+# Environment & Secrets
+backend/.env
+.env
+.env.local
+
+# Dependencies & Build Output
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# Uploaded runtime media (keep directory structure)
+backend/uploads/images/*
+!backend/uploads/images/.gitkeep
+backend/uploads/videos/*
+!backend/uploads/videos/.gitkeep
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
